@@ -1,3 +1,6 @@
+> [!WARNING]
+> **This repository is archived and no longer maintained.** It is an unmodified copy of [sneako/finch](https://github.com/sneako/finch) with no Stord changes. Use the upstream project instead.
+
 ![Finch](./assets/Finch_logo_onWhite.png#gh-light-mode-only)
 ![Finch](./assets/Finch_logo_all-White.png#gh-dark-mode-only)
 
